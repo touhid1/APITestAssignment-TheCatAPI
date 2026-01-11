@@ -1,0 +1,122 @@
+{
+	"info": {
+		"_postman_id": "ebdfbc9f-b98e-4348-a43a-19cc612a60a7",
+		"name": "TheCatAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "29863535"
+	},
+	"item": [
+		{
+			"name": "GET_Breeds_Search_Sibe",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.thecatapi.com/v1/breeds/search?q=sib",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thecatapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"breeds",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "sib"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET_Invalid_Limit_Test",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.thecatapi.com/v1/breeds/search?q=sib",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thecatapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"breeds",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "sib"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "GET_GIF_Search_Limit1",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.thecatapi.com/v1/breeds/search?q=sib",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thecatapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"breeds",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "sib"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST_Vote_CatImage",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://api.thecatapi.com/v1/breeds/search?q=sib",
+					"protocol": "https",
+					"host": [
+						"api",
+						"thecatapi",
+						"com"
+					],
+					"path": [
+						"v1",
+						"breeds",
+						"search"
+					],
+					"query": [
+						{
+							"key": "q",
+							"value": "sib"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
